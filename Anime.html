@@ -1,0 +1,124 @@
+<!DOCTYPE>
+<head>
+<title>CSS Template</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Style the header */
+header {
+  background-color: #666;
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+/* Create two columns/boxes that floats next to each other */
+nav {
+  float: left;
+  width: 30%;
+  height: 300px; /* only for demonstration, should be removed */
+  background: #ccc;
+  padding: 20px;
+}
+
+/* Style the list inside the menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+article {
+  float: left;
+  padding: 20px;
+  width: 70%;
+  background-color: #f1f1f1;
+  height: 300px; /* only for demonstration, should be removed */
+}
+
+/* Clear floats after the columns */
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Style the footer */
+footer {
+  background-color: #777;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
+@media (max-width: 600px) {
+  nav, article {
+    width: 100%;
+    height: auto;
+  }
+}
+</style>
+</head>
+<body>
+
+
+<header>
+  <h2>Favorite Animes</h2>
+</header>
+
+<section>
+  <nav>
+    <ul>
+      <li><a href="#">Seven Deadly Sins</a></li>
+      <li><a href="#">Fluffy Paradise</a></li>
+      <li><a href="#">Tokyo Ghoul</a></li>
+      <li><a href="#">D.Gray-man</a>
+      <li><a href="#">My Next Life As A Villaness all Routes Lead to Doom</a>
+      </ul>
+  </nav>
+  
+  <article>
+    <h1>Seven Deadly Sins</h1>
+    <p>Seven Deadly Sins is about a princess, Elizabeth, who seeks out a legendary group of disgraced knights—the titular Seven Deadly Sins—to help her reclaim her kingdom from tyrannical Holy Knights who staged a coup;</p>
+    <p>The series follows the mismatched group as they reunite, uncover conspiracies, battle powerful foes, and confront their own dark pasts, blending fantasy, action, and humor with deep lore about demons, goddesses, and ancient conflicts.</p>
+  </article>
+      <article>
+        <H1>Fluffy Paradise</H1>
+        <p>Fluffy Paradise is a cozy isekai anime where an overworked Japanese office lady dies and is reborn in a fantasy world as Nema, gaining the ability to be loved by all non-human creatures, allowing her to pet monsters and beasts while navigating a world where humans mistreat them, with a divine mission to judge if humanity deserves to survive. </p>
+        <p>It's known for its cute animal interactions, gentle pace, and focus on Nema's heartwarming goal to create a world where humans and beasts coexist peacefully, despite a darker underlying plot involving a judgmental god and potentially corrupt church.</p>
+      </article>  
+      <article>
+        <h1>Tokyo Ghoul</h1>
+        <p>Tokyo Ghoul is about Ken Kaneki, a college student who becomes a half-human, half-ghoul after a date with a ghoul, Rize, who tries to eat him; he's saved by a transplant of her organs, but now must eat human flesh to survive</p>
+        <p>Forcing him to navigate the secret world of ghouls in Tokyo while struggling with his new identity, leading to themes of identity, prejudice, violence, and belonging as he's caught between human and ghoul societies.<p/>
+      </article>
+        <article>
+          <h1>D.Gray-man</h1>
+          <p> D.Grayman is set in a 19th-century world, following Allen Walker and other Exorcists of the Black Order fighting the demonic army of the Millennium Earl using ancient weapons called Innocence, exploring themes of tragedy, morality, and a 7,000-year holy war against the Earl's Akuma and the Noah Family}. </p>
+          <p>The original anime ran for 103 episodes (2006-2008) with a sequel, D.Gray-man Hallow, in 2016, continuing the story but leaving the manga incomplete due to the creator's health issues, creating a cult following for its unique world and deep narrative.</p>
+        </article>  
+        <article>
+          <h1>My Next Life As A Villainess All Routes Lead To Doom</h1>
+          <p>My Next Life As A Villainess All Routes Lead To Doom is a popular Japanese franchise about a girl reincarnated as the villainess in an otome game, Catarina Claes, who tries to avoid her preordained "doom" endings (exile or death) by diverting from the game's plot</p>
+          <p>Leading to hilarious reverse-harem hijinks and accidental romance with all the game's capture targets. It started as a web novel, adapted into popular light novels, manga, two anime seasons (with an "X" season), a movie, and video games, all centered on Catarina's efforts to live a peaceful life as a "friend" to everyone.</p>
+        </article>
+        
+        
+        
+        
+    </section>
+<footer>
+  <p>Footer</p>
+</footer>
+
+</body>
+</html>
